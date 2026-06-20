@@ -1,0 +1,10 @@
+{
+  "name": "ilma AI Assistant",
+  "description": "A sassy, confident, and witty voice-to-voice AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
